@@ -3,7 +3,7 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · **日本語**
 
 <p>
-  <a href="https://github.com/RitOnchain/100x-claude-engineer">
+  <a href="https://github.com/zbikowski88/100x-claude-engineer">
     <img alt="100x Claude Engineer：パーカー姿の猫が Claude のシンボルの前でノートパソコンを使ってコードを書いている。" src="assets/banner.png" width="100%">
   </a>
 </p>
@@ -14,7 +14,7 @@
 [![Skills](https://img.shields.io/badge/skills-7-D97757?style=flat-square)](#できること)
 [![Specialist lenses](https://img.shields.io/badge/specialist_lenses-12-D97757?style=flat-square)](#あなたの-100x-チーム)
 [![Playbooks](https://img.shields.io/badge/playbooks-10-D97757?style=flat-square)](#できること)
-[![CI](https://img.shields.io/github/actions/workflow/status/RitOnchain/100x-claude-engineer/ci.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/RitOnchain/100x-claude-engineer/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/zbikowski88/100x-claude-engineer/ci.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/zbikowski88/100x-claude-engineer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1F1E1D?style=flat-square)](LICENSE)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
@@ -41,8 +41,8 @@
 Claude Code で：
 
 ```text
-/plugin marketplace add RitOnchain/100x-claude-engineer
-/plugin install 100x@ritonchain
+/plugin marketplace add zbikowski88/100x-claude-engineer
+/plugin install 100x@zbikowski88
 ```
 
 あとは仕事を任せるだけ：
@@ -57,8 +57,8 @@ Claude Code と、`python3` で使える Python 3.9 以上が必要です（macO
 
 プラグインは Claude Code 向けです。同じ方法を Claude アプリ用のスキルとしても提供しています：
 
-[![Try it in Claude](https://img.shields.io/badge/Try_it_in_Claude-no_install-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2F100x-claude-engineer%2Fblob%2Fmain%2Fclaude-app%2FSKILL.md%20and%20follow%20that%20method%20for%20this%20conversation.%20Its%20references%2F%20files%20are%20in%20the%20engine%2F%20folder%20of%20the%20same%20repo%20%28lenses%2C%20playbooks%2C%20unslop.md%2C%20templates%2Fplan.md%29%3A%20read%20only%20the%20ones%20my%20task%20needs.%20Start%20by%20asking%20me%20what%20I%20want%20to%20build%2C%20one%20question%20at%20a%20time.)
-[![Download for the Claude app](https://img.shields.io/badge/Download-skill_ZIP-1F1E1D?style=for-the-badge)](https://github.com/RitOnchain/100x-claude-engineer/raw/main/dist/100x-engineer.zip)
+[![Try it in Claude](https://img.shields.io/badge/Try_it_in_Claude-no_install-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2Fzbikowski88%2F100x-claude-engineer%2Fblob%2Fmain%2Fclaude-app%2FSKILL.md%20and%20follow%20that%20method%20for%20this%20conversation.%20Its%20references%2F%20files%20are%20in%20the%20engine%2F%20folder%20of%20the%20same%20repo%20%28lenses%2C%20playbooks%2C%20unslop.md%2C%20templates%2Fplan.md%29%3A%20read%20only%20the%20ones%20my%20task%20needs.%20Start%20by%20asking%20me%20what%20I%20want%20to%20build%2C%20one%20question%20at%20a%20time.)
+[![Download for the Claude app](https://img.shields.io/badge/Download-skill_ZIP-1F1E1D?style=for-the-badge)](https://github.com/zbikowski88/100x-claude-engineer/raw/main/dist/100x-engineer.zip)
 
 **Try it in Claude** を押すと、Claude がこのリポジトリから方法を読み込むチャットが開きます。インストール不要ですが、ウェブアクセスをオンにする必要があります。**Download** で `100x-engineer.zip` を取得し、Claude アプリの **Customize → Skills → + → Upload a skill**（[claude.ai/customize/skills](https://claude.ai/customize/skills)）で一度アップロードすれば、何かを作るよう頼むたびに Claude がこのスキルを使います。
 

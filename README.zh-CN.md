@@ -3,7 +3,7 @@
 [English](README.md) · **简体中文** · [日本語](README.ja.md)
 
 <p>
-  <a href="https://github.com/RitOnchain/100x-claude-engineer">
+  <a href="https://github.com/zbikowski88/100x-claude-engineer">
     <img alt="100x Claude Engineer：一只穿连帽衫的猫在 Claude 标志前用笔记本电脑写代码。" src="assets/banner.png" width="100%">
   </a>
 </p>
@@ -14,7 +14,7 @@
 [![Skills](https://img.shields.io/badge/skills-7-D97757?style=flat-square)](#你能得到什么)
 [![Specialist lenses](https://img.shields.io/badge/specialist_lenses-12-D97757?style=flat-square)](#你的-100x-团队)
 [![Playbooks](https://img.shields.io/badge/playbooks-10-D97757?style=flat-square)](#你能得到什么)
-[![CI](https://img.shields.io/github/actions/workflow/status/RitOnchain/100x-claude-engineer/ci.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/RitOnchain/100x-claude-engineer/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/zbikowski88/100x-claude-engineer/ci.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/zbikowski88/100x-claude-engineer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1F1E1D?style=flat-square)](LICENSE)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
@@ -45,7 +45,7 @@
 > 2. 下载技能包并解压到 OpenCode 的技能目录：
 >    ```bash
 >    mkdir -p ~/.config/opencode/skills
->    curl -L -o 100x-engineer.zip https://github.com/RitOnchain/100x-claude-engineer/raw/main/dist/100x-engineer.zip
+>    curl -L -o 100x-engineer.zip https://github.com/zbikowski88/100x-claude-engineer/raw/main/dist/100x-engineer.zip
 >    unzip 100x-engineer.zip -d ~/.config/opencode/skills
 >    ```
 >    解压后应得到 `~/.config/opencode/skills/100x-engineer/SKILL.md`（[OpenCode 技能文档](https://opencode.ai/docs/skills)）。
@@ -58,8 +58,8 @@
 在 Claude Code 中：
 
 ```text
-/plugin marketplace add RitOnchain/100x-claude-engineer
-/plugin install 100x@ritonchain
+/plugin marketplace add zbikowski88/100x-claude-engineer
+/plugin install 100x@zbikowski88
 ```
 
 然后给它一个任务：
@@ -74,8 +74,8 @@
 
 插件是为 Claude Code 制作的。同一套方法也提供了一个 Claude 应用技能版本：
 
-[![Try it in Claude](https://img.shields.io/badge/Try_it_in_Claude-no_install-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2F100x-claude-engineer%2Fblob%2Fmain%2Fclaude-app%2FSKILL.md%20and%20follow%20that%20method%20for%20this%20conversation.%20Its%20references%2F%20files%20are%20in%20the%20engine%2F%20folder%20of%20the%20same%20repo%20%28lenses%2C%20playbooks%2C%20unslop.md%2C%20templates%2Fplan.md%29%3A%20read%20only%20the%20ones%20my%20task%20needs.%20Start%20by%20asking%20me%20what%20I%20want%20to%20build%2C%20one%20question%20at%20a%20time.)
-[![Download for the Claude app](https://img.shields.io/badge/Download-skill_ZIP-1F1E1D?style=for-the-badge)](https://github.com/RitOnchain/100x-claude-engineer/raw/main/dist/100x-engineer.zip)
+[![Try it in Claude](https://img.shields.io/badge/Try_it_in_Claude-no_install-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2Fzbikowski88%2F100x-claude-engineer%2Fblob%2Fmain%2Fclaude-app%2FSKILL.md%20and%20follow%20that%20method%20for%20this%20conversation.%20Its%20references%2F%20files%20are%20in%20the%20engine%2F%20folder%20of%20the%20same%20repo%20%28lenses%2C%20playbooks%2C%20unslop.md%2C%20templates%2Fplan.md%29%3A%20read%20only%20the%20ones%20my%20task%20needs.%20Start%20by%20asking%20me%20what%20I%20want%20to%20build%2C%20one%20question%20at%20a%20time.)
+[![Download for the Claude app](https://img.shields.io/badge/Download-skill_ZIP-1F1E1D?style=for-the-badge)](https://github.com/zbikowski88/100x-claude-engineer/raw/main/dist/100x-engineer.zip)
 
 **Try it in Claude** 会打开一个对话，让 Claude 从本仓库读取这套方法。无需安装，但需要开启网页访问。**Download** 会下载 `100x-engineer.zip`。在 Claude 应用的 **Customize → Skills → + → Upload a skill**（[claude.ai/customize/skills](https://claude.ai/customize/skills)）上传一次，之后每当你让 Claude 构建东西时它都会使用这个技能。
 

@@ -5,15 +5,15 @@
 Inside Claude Code:
 
 ```text
-/plugin marketplace add RitOnchain/100x-claude-engineer
-/plugin install 100x@ritonchain
+/plugin marketplace add zbikowski88/100x-claude-engineer
+/plugin install 100x@zbikowski88
 ```
 
 Or from your shell:
 
 ```bash
-claude plugin marketplace add RitOnchain/100x-claude-engineer
-claude plugin install 100x@ritonchain
+claude plugin marketplace add zbikowski88/100x-claude-engineer
+claude plugin install 100x@zbikowski88
 ```
 
 Check it loaded:
@@ -53,15 +53,15 @@ Then ask normally ("build me a dashboard for my sales CSV"). Claude loads the sk
 ## Manual install (no marketplace)
 
 ```bash
-git clone https://github.com/RitOnchain/100x-claude-engineer
+git clone https://github.com/zbikowski88/100x-claude-engineer
 claude --plugin-dir ./100x-claude-engineer
 ```
 
 ## Uninstall
 
 ```bash
-claude plugin uninstall 100x@ritonchain
-claude plugin marketplace remove ritonchain
+claude plugin uninstall 100x@zbikowski88
+claude plugin marketplace remove zbikowski88
 ```
 
 Then delete the `.100x/` folder from any project where you used it. Nothing else is written anywhere.
@@ -71,7 +71,7 @@ In the Claude app, remove the skill under **Customize → Skills**.
 ## Update
 
 ```bash
-claude plugin marketplace update ritonchain
+claude plugin marketplace update zbikowski88
 ```
 
 

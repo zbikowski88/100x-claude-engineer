@@ -3,7 +3,7 @@
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 <p>
-  <a href="https://github.com/RitOnchain/100x-claude-engineer">
+  <a href="https://github.com/zbikowski88/100x-claude-engineer">
     <img alt="100x Claude Engineer: a cat in a hoodie codes on a laptop in front of the Claude symbol." src="assets/banner.png" width="100%">
   </a>
 </p>
@@ -14,7 +14,7 @@
 [![Skills](https://img.shields.io/badge/skills-{{count:skills}}-D97757?style=flat-square)](#what-you-get)
 [![Specialist lenses](https://img.shields.io/badge/specialist_lenses-{{count:lenses}}-D97757?style=flat-square)](#your-100x-team)
 [![Playbooks](https://img.shields.io/badge/playbooks-{{count:playbooks}}-D97757?style=flat-square)](#what-you-get)
-[![CI](https://img.shields.io/github/actions/workflow/status/RitOnchain/100x-claude-engineer/ci.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/RitOnchain/100x-claude-engineer/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/zbikowski88/100x-claude-engineer/ci.yml?branch=main&style=flat-square&label=tests&logo=github)](https://github.com/zbikowski88/100x-claude-engineer/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1F1E1D?style=flat-square)](LICENSE)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
@@ -39,8 +39,8 @@ Type `/100x:build a Telegram agent that handles all my GTM` and your senior arch
 In Claude Code:
 
 ```text
-/plugin marketplace add RitOnchain/100x-claude-engineer
-/plugin install 100x@ritonchain
+/plugin marketplace add zbikowski88/100x-claude-engineer
+/plugin install 100x@zbikowski88
 ```
 
 Then give it a job:
@@ -55,8 +55,8 @@ Needs Claude Code and Python 3.9+ available as `python3` (macOS, Linux, or Windo
 
 The plugin is made for Claude Code. The same method also ships as one skill for the Claude app:
 
-{{try:Read https://github.com/RitOnchain/100x-claude-engineer/blob/main/claude-app/SKILL.md and follow that method for this conversation. Its references/ files are in the engine/ folder of the same repo (lenses, playbooks, unslop.md, templates/plan.md): read only the ones my task needs. Start by asking me what I want to build, one question at a time.}}
-[![Download for the Claude app](https://img.shields.io/badge/Download-skill_ZIP-1F1E1D?style=for-the-badge)](https://github.com/RitOnchain/100x-claude-engineer/raw/main/dist/100x-engineer.zip)
+{{try:Read https://github.com/zbikowski88/100x-claude-engineer/blob/main/claude-app/SKILL.md and follow that method for this conversation. Its references/ files are in the engine/ folder of the same repo (lenses, playbooks, unslop.md, templates/plan.md): read only the ones my task needs. Start by asking me what I want to build, one question at a time.}}
+[![Download for the Claude app](https://img.shields.io/badge/Download-skill_ZIP-1F1E1D?style=for-the-badge)](https://github.com/zbikowski88/100x-claude-engineer/raw/main/dist/100x-engineer.zip)
 
 **Try it in Claude** opens a chat with a prompt that has Claude read the method from this repo. Nothing to install, but it needs web access turned on. **Download** gets `100x-engineer.zip`. Upload it once in the Claude app under **Customize → Skills → + → Upload a skill** ([claude.ai/customize/skills](https://claude.ai/customize/skills)), and Claude uses it whenever you ask it to build something.
 
@@ -126,8 +126,8 @@ Map speed on five real repos, from 19 to 7,033 files: under 4 seconds cold, unde
 - **Windows** needs WSL (the hooks call `python3`).
 - **Everything stays on your machine.** The engine makes no network calls. It writes only to a `.100x/` folder in your project.
 
-{{ask:Read the GitHub repo https://github.com/RitOnchain/100x-claude-engineer, starting with README.md and skills/build/SKILL.md. Explain in plain words what this Claude Code plugin does and what it doesn't. Then ask me 3 short questions, one at a time, about the projects I work on and how I use Claude today. After my answers, tell me honestly whether it fits my workflow and which command I should try first.}}
-{{code:Install the Claude Code plugin from this repo: run /plugin marketplace add RitOnchain/100x-claude-engineer and then /plugin install 100x@ritonchain. Then walk me through a first use of /100x:map and /100x:plan on this repository, one step at a time, and wait for me after each step.}}
+{{ask:Read the GitHub repo https://github.com/zbikowski88/100x-claude-engineer, starting with README.md and skills/build/SKILL.md. Explain in plain words what this Claude Code plugin does and what it doesn't. Then ask me 3 short questions, one at a time, about the projects I work on and how I use Claude today. After my answers, tell me honestly whether it fits my workflow and which command I should try first.}}
+{{code:Install the Claude Code plugin from this repo: run /plugin marketplace add zbikowski88/100x-claude-engineer and then /plugin install 100x@zbikowski88. Then walk me through a first use of /100x:map and /100x:plan on this repository, one step at a time, and wait for me after each step.}}
 
 ## FAQ
 

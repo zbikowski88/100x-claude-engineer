@@ -8,7 +8,7 @@ import sys
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO = "RitOnchain/100x-claude-engineer"
+REPO = "zbikowski88/100x-claude-engineer"
 
 
 def _prompt(text):
